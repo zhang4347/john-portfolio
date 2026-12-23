@@ -624,12 +624,14 @@
   .more-card .tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .more-card .tag { background: var(--bg-card); border: 1px solid var(--line); padding: 3px 9px; font-family: var(--mono); font-size: 11px; color: var(--text-dim); border-radius: 2px; }
 
+  .shots.cols-phone { grid-template-columns: 1fr 1.7fr; }
   @media (max-width: 900px) {
     .more { grid-template-columns: 1fr 1fr; }
     .hero .name-card { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 768px) {
     .detail { margin-left: 0; grid-template-columns: 1fr; }
+    .shots.cols-phone { grid-template-columns: 1fr; }
     .more { grid-template-columns: 1fr; }
     .hero .name-card { grid-template-columns: 1fr; }
     .btn { flex: 1 1 auto; text-align: center; }
@@ -1029,11 +1031,11 @@
 </article>
 
 <!-- ===== CASE 5: 二手車競標平台 ===== -->
-<article class="case" data-tags="commerce">
+<article class="case" data-tags="commerce ai">
   <div class="case-header">
     <div class="num">— 05</div>
     <h3>二手車線上競標平台
-      <small>LINE LIFF · Wallet · Payment · Bidding</small>
+      <small>LINE LIFF · AI Valuation · Wallet · Bidding</small>
     </h3>
   </div>
 
@@ -1042,7 +1044,8 @@
     <div class="content">
       <div class="text">
         <p>替車行開發的線上競標平台。系統<strong>每天自動彙整二手車平台上的車源</strong>，買家不用再逐一比對各個平台，直接在 LINE 裡就能看車、出價。</p>
-        <p>買家先透過藍新金流在錢包儲值，再對想要的車投標，平台同時公開最新成交紀錄。除了車輛、競標、錢包這些主要功能，也包含推薦與分享，以及服務條款、退款政策等<strong>對外營運需要的完整配套</strong>。</p>
+        <p>每台車都有 <strong>AI 估值與估價理由</strong>（年份、里程、查定評價、市場需求），並附上車輛查定表，讓買家出價有依據。買家透過藍新金流在錢包儲值後投標，出價時金額先凍結，最高價者得標。</p>
+        <p>除了網頁，LINE 官方帳號本身也能操作：輸入「車輛」會回傳可左右滑動的車卡，輸入「錢包」查餘額與交易紀錄，輸入「推薦碼」取得分享連結，好友成交後可獲得分潤。</p>
       </div>
       <div class="meta">
         <dl>
@@ -1059,12 +1062,24 @@
               <span class="tag">Python</span>
               <span class="tag">LINE LIFF</span>
               <span class="tag">藍新金流</span>
+              <span class="tag">LLM</span>
             </div>
           </dd>
           <dt>Modules</dt>
-          <dd>車輛．競標．錢包．成交紀錄．推薦分享</dd>
+          <dd>車源彙整．AI 估值．競標．錢包．成交紀錄．推薦分潤</dd>
         </dl>
       </div>
+    </div>
+  </div>
+
+  <div class="shots cols-phone">
+    <div class="shot">
+      <img src="assets/cars-line-carousel.webp" alt="LINE 官方帳號內的車輛卡片" width="454" height="472" loading="lazy" decoding="async">
+      <div class="caption">LINE 官方帳號：輸入「車輛」即回傳車卡，顯示 AI 估值與競標人數</div>
+    </div>
+    <div class="shot">
+      <img src="assets/cars-detail.webp" alt="車輛詳情頁與 AI 估值說明" width="1005" height="1117" loading="lazy" decoding="async">
+      <div class="caption">車輛詳情：照片、查定表、AI 估值與估價理由（車牌已遮蔽）</div>
     </div>
   </div>
 </article>
